@@ -1,0 +1,14 @@
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\bin\Debug\net10.0\CourseExercicioUm.exe
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\bin\Debug\net10.0\CourseExercicioUm.deps.json
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\bin\Debug\net10.0\CourseExercicioUm.runtimeconfig.json
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\bin\Debug\net10.0\CourseExercicioUm.dll
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\bin\Debug\net10.0\CourseExercicioUm.pdb
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\obj\Debug\net10.0\CourseExercicioUm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\obj\Debug\net10.0\CourseExercicioUm.AssemblyInfoInputs.cache
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\obj\Debug\net10.0\CourseExercicioUm.AssemblyInfo.cs
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\obj\Debug\net10.0\CourseExercicioUm.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\obj\Debug\net10.0\CourseExercicioUm.dll
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\obj\Debug\net10.0\refint\CourseExercicioUm.dll
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\obj\Debug\net10.0\CourseExercicioUm.pdb
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\obj\Debug\net10.0\CourseExercicioUm.genruntimeconfig.cache
+C:\Users\Gabriel Affonso\Desktop\Udemy\C#Completo\section 8\CourseExercicioUm\obj\Debug\net10.0\ref\CourseExercicioUm.dll
